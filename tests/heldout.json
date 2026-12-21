@@ -1,0 +1,657 @@
+[
+ {
+  "id": "PJ-146",
+  "source": "real (own catalog, held-out)",
+  "title": "Glass tea mug with infuser and lid 350 ml",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-147",
+  "source": "real (own catalog, held-out)",
+  "title": "Wooden serving tray 44x25 cm",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-150",
+  "source": "real (own catalog, held-out)",
+  "title": "Fabric drawer organiser for underwear and socks 28x14x13 cm, grey",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-162",
+  "source": "real (own catalog, held-out)",
+  "title": "DIY tulip mirror cube night lamp, pink",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-164",
+  "source": "real (own catalog, held-out)",
+  "title": "Plush bunny hot water bottle 400 ml, pink",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN"
+  ]
+ },
+ {
+  "id": "PJ-173",
+  "source": "real (own catalog, held-out)",
+  "title": "Fluffy croissant plush slippers, EU 35-41",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FOOTWEAR-LABEL",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-176",
+  "source": "real (own catalog, held-out)",
+  "title": "Wooden Christmas church house with LED light",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-179",
+  "source": "real (own catalog, held-out)",
+  "title": "USB heated plush foot warmer, grey",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-182",
+  "source": "real (own catalog, held-out)",
+  "title": "LED shower head with temperature colours and stop button",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-185",
+  "source": "real (own catalog, held-out)",
+  "title": "Heart-shaped double-wall glass mugs, set of 2, 240 ml",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-186",
+  "source": "real (own catalog, held-out)",
+  "title": "Kalimba 17-key thumb piano, pink with elephant",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-195",
+  "source": "real (own catalog, held-out)",
+  "title": "Fluffy faux-fur half-moon handbag, cream",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-198",
+  "source": "real (own catalog, held-out)",
+  "title": "Folding umbrella with flowers that appear when wet, light blue",
+  "description": "flower-reveal umbrella Light Blue",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-200",
+  "source": "real (own catalog, held-out)",
+  "title": "Silent wooden wall clock, moon design, 30 cm",
+  "description": "moon silent wall clock 12in 2D wood",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-207",
+  "source": "real (own catalog, held-out)",
+  "title": "Car headrest neck pillow, faux leather, coral pink",
+  "description": "car seat headrest neck pillow artificial leather, colour B coral-pink",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-215",
+  "source": "real (own catalog, held-out)",
+  "title": "Fluffy knit hat with cat ears and embroidered cat, pink",
+  "description": "cat ears knitted hat with embroidery SMT076-pink, one size",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-225",
+  "source": "real (own catalog, held-out)",
+  "title": "Faux fur cross-over neck scarf with pompoms, pink",
+  "description": "plush cross scarf faux rabbit fur with plush balls, Color Pink, one size",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-229",
+  "source": "real (own catalog, held-out)",
+  "title": "Wooden carousel music box with horses, wind-up, 17x10 cm",
+  "description": "rotary wooden music box beech, Color JY005 (carousel with horses), clockwork 18-note, no batteries; shipping EUR5.55",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-232",
+  "source": "real (own catalog, held-out)",
+  "title": "Cable-knit Christmas stocking, red, 46 cm",
+  "description": "knitted Christmas stocking pendant rhombic, Color red, 46cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-247",
+  "source": "real (own catalog, held-out)",
+  "title": "Extra long plush hot water bottle 76 cm, pink",
+  "description": "2000ml extra long hot water bottle 76x10cm soft plush removable cover, Color Bag-01 (pink)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN"
+  ]
+ },
+ {
+  "id": "PJ-256",
+  "source": "real (own catalog, held-out)",
+  "title": "Kids teepee play tent, white, 1.6 m",
+  "description": "kids teepee play tent 1.6 m, Color White 1.6 Meter",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE"
+  ]
+ },
+ {
+  "id": "PJ-262",
+  "source": "real (own catalog, held-out)",
+  "title": "Heated desk mat 80x33 cm, light pink",
+  "description": "heated desk pad 80x33 cm, 5 levels touch, 4h auto-off, Color Light Pink-EU plug",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-266",
+  "source": "real (own catalog, held-out)",
+  "title": "Fluffy earmuffs on lace headband with bows",
+  "description": "deer plush lace bow earmuffs, Color \"Comes with 2 bows\"",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-269",
+  "source": "real (own catalog, held-out)",
+  "title": "Kalimba with 17 keys, pink elephant",
+  "description": "Lydesy 17-key kalimba, Color 17key elephant pink",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-271",
+  "source": "real (own catalog, held-out)",
+  "title": "Cloud wrist rest set for keyboard and mouse, pink",
+  "description": "3pcs cloud keyboard + mouse wrist rest + flower coaster, Color Pink",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-273",
+  "source": "real (own catalog, held-out)",
+  "title": "Glass propagation station, 3 vases on wooden tray",
+  "description": "glass terrarium/propagation station, Color 3B (3 bulbs)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-274",
+  "source": "real (own catalog, held-out)",
+  "title": "Quilted laptop sleeve with bows, pink, 15 inch",
+  "description": "bowknot quilted laptop sleeve, Color Pink, Size 15 inch",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ]
+ },
+ {
+  "id": "PJ-292",
+  "source": "real (own catalog, held-out)",
+  "title": "Bird toy set, 15 pcs, colourful",
+  "description": "parrot/budgie toy set, Color 15 pack",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-301",
+  "source": "real (own catalog, held-out)",
+  "title": "Cherry blossom LED bonsai tree lamp, pink",
+  "description": "artificial cherry blossom bonsai LED table lamp, touch switch, USB/battery, Color Plum blossom",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-307",
+  "source": "real (own catalog, held-out)",
+  "title": "Electric scalp massager with 4 heads, mint green",
+  "description": "waterproof electric scalp/head massager 4 heads, rechargeable, Color Green",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-311",
+  "source": "real (own catalog, held-out)",
+  "title": "Building block orchid in a pot, lilac, 619 pcs",
+  "description": "orchid (phalaenopsis) potted plant building blocks 619pcs No Box, 32x26cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE"
+  ]
+ },
+ {
+  "id": "PJ-336",
+  "source": "real (own catalog, held-out)",
+  "title": "Christmas reindeer dog outfit with antlers, size L (35-40 cm)",
+  "description": "Christmas reindeer antler dog outfit with D-ring, Size L 35-40cm (check colour: photos green, title red)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ]
+ },
+ {
+  "id": "PJ-347",
+  "source": "real (own catalog, held-out)",
+  "title": "Children's tipi play tent with wooden frame, LED garland and mat",
+  "description": "children's cotton tipi tent, pine frame, window, LED garland, quilted mat",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-354",
+  "source": "real (own catalog, held-out)",
+  "title": "DIY miniature dollhouse kit, pink two-storey loft with LED",
+  "description": "DIY miniature dollhouse kit, pink 2-storey loft with LED, 24.5x20.5x15.6 cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-359",
+  "source": "real (own catalog, held-out)",
+  "title": "Mini sewing machine with 12 stitches and foot pedal, lilac",
+  "description": "mini sewing machine 12 stitches, foot pedal, LED, white/lilac",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ },
+ {
+  "id": "PJ-363",
+  "source": "real (own catalog, held-out)",
+  "title": "Wooden baby play gym with cloud, star and moon pendants",
+  "description": "natural wooden baby play gym arch 69x62 cm with felt cloud, star, moon and bead pendants",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-UNDER3"
+  ]
+ },
+ {
+  "id": "PJ-366",
+  "source": "real (own catalog, held-out)",
+  "title": "2-in-1 wooden balance bike and tricycle, pink",
+  "description": "Hypermotion Percy 2-in-1 wooden balance bike and tricycle, pink wheels/seat/grips, 18m+, seat 29/31/33 cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-UNDER3"
+  ]
+ },
+ {
+  "id": "PJ-477",
+  "source": "real (own catalog, held-out)",
+  "title": "Foldable mini washing machine 13 L with spin basket, beige",
+  "description": "13L foldable mini washing machine, Beige, EU plug",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ]
+ }
+]

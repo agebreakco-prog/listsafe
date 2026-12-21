@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "PJ-143",
+  "source": "real (own catalog)",
+  "title": "Bento lunch box 3 compartments with spoon and fork, pink",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "lunch box: food contact"
+ },
+ {
+  "id": "PJ-144",
+  "source": "real (own catalog)",
+  "title": "Porcelain lemon mug XXL 1 L",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "porcelain mug: food contact (ceramic DoC)"
+ },
+ {
+  "id": "PJ-152",
+  "source": "real (own catalog)",
+  "title": "Quick-dry microfibre towel 40x80 cm, light grey",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "towel: fibre composition"
+ },
+ {
+  "id": "PJ-163",
+  "source": "real (own catalog)",
+  "title": "Mini mushroom table lamp, USB rechargeable",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "USB rechargeable lamp"
+ },
+ {
+  "id": "PJ-166",
+  "source": "real (own catalog)",
+  "title": "Kids instant print camera, lilac purple",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "kids camera = toy + electronics"
+ },
+ {
+  "id": "PJ-167",
+  "source": "real (own catalog)",
+  "title": "Lying duck silicone night light, rechargeable",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "rechargeable night light"
+ },
+ {
+  "id": "PJ-175",
+  "source": "real (own catalog)",
+  "title": "Kids projection drawing table with music and pens",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "projection drawing toy"
+ },
+ {
+  "id": "PJ-177",
+  "source": "real (own catalog)",
+  "title": "USB mug warmer coaster, 3 heat levels, pink",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "USB mug warmer: not food contact, no battery"
+ },
+ {
+  "id": "PJ-187",
+  "source": "real (own catalog)",
+  "title": "Capybara plush rechargeable hand warmer with display",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "rechargeable hand warmer"
+ },
+ {
+  "id": "PJ-189",
+  "source": "real (own catalog)",
+  "title": "Kids video walkie-talkies 2-pack, pink and blue",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-RADIO",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "kids walkie-talkies: toy + radio"
+ },
+ {
+  "id": "PJ-190",
+  "source": "real (own catalog)",
+  "title": "Bike rear light with turn signals and wireless remote",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-RADIO",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-STVZO",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "bike light with wireless remote: StVZO in DE"
+ },
+ {
+  "id": "PJ-192",
+  "source": "real (own catalog)",
+  "title": "Peekaboo elephant plush that sings and flaps its ears",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "singing plush = electronic toy"
+ },
+ {
+  "id": "PJ-193",
+  "source": "real (own catalog)",
+  "title": "Mini massage gun with 4 heads, USB rechargeable",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "massage gun"
+ },
+ {
+  "id": "PJ-196",
+  "source": "real (own catalog)",
+  "title": "Mini karaoke speaker with 2 wireless mics and RGB light",
+  "description": "",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-RADIO",
+   "CHG-USBC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "portable karaoke speaker: common charger"
+ },
+ {
+  "id": "PJ-199",
+  "source": "real (own catalog)",
+  "title": "Building block flowers in display case, pink camellias",
+  "description": "brick flower box pink camellia 7326 with box",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE"
+  ],
+  "note": "building block set"
+ },
+ {
+  "id": "PJ-204",
+  "source": "real (own catalog)",
+  "title": "Chubby seal plush pillow (grumpy face), 40 cm",
+  "description": "chubby seal plush pillow 40cm Angry",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TOY-STATUS"
+  ],
+  "note": "animal plush pillow: toy status unclear"
+ },
+ {
+  "id": "PJ-206",
+  "source": "real (own catalog)",
+  "title": "Fluffy faux fur bucket hat, beige",
+  "description": "fluffy faux-fur bucket hat Beige",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "faux fur hat"
+ },
+ {
+  "id": "PJ-209",
+  "source": "real (own catalog)",
+  "title": "DIY felt Christmas tree for kids, 32 ornaments + 5 m string light",
+  "description": "DIY felt Christmas tree for kids, PA 32 ornaments + 5 m string light",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "felt tree for kids with string light"
+ },
+ {
+  "id": "PJ-212",
+  "source": "real (own catalog)",
+  "title": "Kids bean bag chair / stuffed animal storage, pink-white stripes, size M",
+  "description": "bean bag storage stuffed animal chair canvas zip, Size M, LightPink (no filling)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-CHILD",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "kids bean bag cover"
+ },
+ {
+  "id": "PJ-218",
+  "source": "real (own catalog)",
+  "title": "Jellyfish mood lamp, colour-changing LED, USB/battery",
+  "description": "colour changing jellyfish lamp USB/battery, Medium Size",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "USB/battery lamp"
+ },
+ {
+  "id": "PJ-219",
+  "source": "real (own catalog)",
+  "title": "Heated eye mask with 3 heat levels, EU plug",
+  "description": "heated eye mask 3 heat levels, Plug EU, colour Heating",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TEX-FIBRE",
+   "WEEE"
+  ],
+  "note": "mains heated eye mask"
+ },
+ {
+  "id": "PJ-220",
+  "source": "real (own catalog)",
+  "title": "Vintage wax seal stamp gift set (stove, spoon, wax beads, 5 brass heads)",
+  "description": "wax seal stamp set vintage gift box HCS001-18 (green handle, 5 heads, wax jar, stove, candle)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN"
+  ],
+  "note": "wax stove + candle: heat warnings; has product code"
+ },
+ {
+  "id": "PJ-245",
+  "source": "real (own catalog)",
+  "title": "Throw blanket with crocheted roses, pink",
+  "description": "crocheted rose bouquet blanket, sku 14 pink, 80 cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "throw blanket"
+ },
+ {
+  "id": "PJ-251",
+  "source": "real (own catalog)",
+  "title": "Weighted plush capybara, 30 cm",
+  "description": "weighted plush capybara long arms, Height 30CM",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TOY-STATUS"
+  ],
+  "note": "weighted plush animal"
+ },
+ {
+  "id": "PJ-253",
+  "source": "real (own catalog)",
+  "title": "Cute cat wireless mouse, pink",
+  "description": "cute cat wireless mouse 2.4G, 3 DPI levels, Color Pink (1x AA not included)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-RADIO",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "wireless mouse, AA not included: no battery duties, no USB-C rule"
+ },
+ {
+  "id": "PJ-254",
+  "source": "real (own catalog)",
+  "title": "Rain cloud humidifier and aroma diffuser",
+  "description": "rain cloud humidifier UFO aroma diffuser, remote, LED, Color White-EU Plug",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "mains humidifier, IR remote"
+ },
+ {
+  "id": "PJ-255",
+  "source": "real (own catalog)",
+  "title": "Heart-shaped wooden puzzle, kitten and hamster",
+  "description": "animal wooden jigsaw puzzle, heart kitten+hamster, TT-XIN-6006-A5 (~50 pcs)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE"
+  ],
+  "note": "wooden puzzle (kitten motif, not a pet product); has product code"
+ },
+ {
+  "id": "PJ-272",
+  "source": "real (own catalog)",
+  "title": "Lobster claw oven mitts, pair",
+  "description": "lobster claw oven mitts long cotton, Color 2PCS",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "PPE-OVEN",
+   "TEX-FIBRE"
+  ],
+  "note": "oven mitts = PPE + textile"
+ },
+ {
+  "id": "PJ-299",
+  "source": "real (own catalog)",
+  "title": "Karaoke speaker with 2 wireless microphones, beige",
+  "description": "portable Bluetooth karaoke speaker + 2 wireless mics, RGB light, Color Beige",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-RADIO",
+   "CHG-USBC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "bluetooth karaoke speaker"
+ },
+ {
+  "id": "PJ-303",
+  "source": "real (own catalog)",
+  "title": "Glass cup with pink bows, bamboo lid and glass straw, 500 ml",
+  "description": "500ml pink bow glass tumbler with lid and straw, Color 1pc",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FCM-DOC",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "glass cup, natural bamboo lid: not a bamboo-plastic composite"
+ },
+ {
+  "id": "PJ-304",
+  "source": "real (own catalog)",
+  "title": "Highland cow plush toy, cream, 45 cm",
+  "description": "huggable highland cattle plush 45cm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE"
+  ],
+  "note": "plush toy"
+ },
+ {
+  "id": "PJ-312",
+  "source": "real (own catalog)",
+  "title": "3D felt busy book for toddlers, farm",
+  "description": "soft felt Montessori quiet book / busy board, Color Farm",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-TOY",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-UNDER3"
+  ],
+  "note": "toddler busy book: under-3 toy"
+ },
+ {
+  "id": "PJ-316",
+  "source": "real (own catalog)",
+  "title": "5-in-1 hot air styler and hair dryer brush, white and gold",
+  "description": "5-in-1 hair dryer brush / curling / straightening hot air styler set, 220-240V EU plug, Color WHITE",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "mains hair styler"
+ },
+ {
+  "id": "PJ-325",
+  "source": "real (own catalog)",
+  "title": "Oversized wearable hooded blanket, pink, 180 cm",
+  "description": "oversized hooded blanket sweatshirt, sherpa/flannel, Color Pink, Size 180CM",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "wearable blanket"
+ },
+ {
+  "id": "PJ-328",
+  "source": "real (own catalog)",
+  "title": "Axolotl silicone night lamp, pink, rechargeable",
+  "description": "food-grade silicone squishy axolotl night light, 3-level touch dimming, 30-min timer, USB rechargeable",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "night lamp, \"food-grade\" silicone is not a food contact article"
+ },
+ {
+  "id": "PJ-344",
+  "source": "real (own catalog)",
+  "title": "Silky pillowcase gift set with sleep cap, eye mask and scrunchie",
+  "description": "satin pillowcase gift set with sleep cap, eye mask, scrunchie, silver grey",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "satin pillowcase set"
+ },
+ {
+  "id": "PJ-356",
+  "source": "real (own catalog)",
+  "title": "Kids instant print camera with 32 GB card, lilac",
+  "description": "kids instant thermal print camera lilac, 2.4 inch screen, 32GB card, paper rolls",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "kids camera"
+ },
+ {
+  "id": "PJ-358",
+  "source": "real (own catalog)",
+  "title": "Bunny kids alarm clock with sleep trainer and night light",
+  "description": "bunny kids alarm clock with sleep trainer, night light, sounds, rechargeable",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-CHILD",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "kids alarm clock: child product, not a toy"
+ },
+ {
+  "id": "PJ-367",
+  "source": "real (own catalog)",
+  "title": "Bunny karaoke microphone for kids with Bluetooth speaker, pink",
+  "description": "kids Bluetooth karaoke microphone with speaker, pink bunny panel, voice changer, rechargeable, Pink variant",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-RADIO",
+   "CE-TOY",
+   "CHG-USBC",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "kids bluetooth karaoke mic: toy + radio + USB-C"
+ },
+ {
+  "id": "PJ-470",
+  "source": "real (own catalog)",
+  "title": "Solar bird feeder with WiFi camera, 5 MP, app alerts",
+  "description": "Videolife 5MP solar WiFi bird feeder camera (1PCS WiFi camera)",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "CE-RADIO",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "solar wifi bird camera"
+ },
+ {
+  "id": "PJ-471",
+  "source": "real (own catalog)",
+  "title": "Shiatsu foot massager with heat and remote control",
+  "description": "Shiatsu foot massager with heat + remote, EU plug 220V, navy",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "mains foot massager"
+ },
+ {
+  "id": "PJ-472",
+  "source": "real (own catalog)",
+  "title": "Air compression leg massager boots with display",
+  "description": "PEICON air compression leg massager boots, EU plug 220V, black",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "mains leg massager (no medical claim in text)"
+ },
+ {
+  "id": "PJ-474",
+  "source": "real (own catalog)",
+  "title": "10.1 inch WiFi digital photo frame with touch screen, 32 GB",
+  "description": "Frameo 10.1in WiFi photo frame 32GB, black",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-RADIO",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "WEEE"
+  ],
+  "note": "wifi photo frame (mains)"
+ },
+ {
+  "id": "PJ-526",
+  "source": "real (own catalog)",
+  "title": "Kids pocket digital microscope 1000x with 2.4 inch screen, pink",
+  "description": "Pink, 1000X, 2.4in screen, 1080P photo/video, LED, rechargeable",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "BAT-EPR",
+   "BAT-INFO",
+   "BAT-REMOVE",
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-BATTDG",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "kids digital microscope"
+ },
+ {
+  "id": "PJ-539",
+  "source": "real (own catalog)",
+  "title": "Hand-crank solar system building set with light",
+  "description": "Hand-crank rotating solar system building set with light-up sun + shuttle, ~775 pcs",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "CE-ELEC",
+   "CE-TOY",
+   "DE-ELEKTROG",
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "TOY-AGE",
+   "WEEE"
+  ],
+  "note": "light-up building set"
+ },
+ {
+  "id": "PJ-248",
+  "source": "real (own catalog)",
+  "title": "Snail snuffle toy for dogs with squeaker",
+  "description": "snail shaped snuffle mat for dogs with built-in squeaker, Color Snail",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "dog toy: pet products are not toys"
+ },
+ {
+  "id": "PJ-233",
+  "source": "real (own catalog)",
+  "title": "Sewing box with sewing kit and removable tray, pastel pink, 15.5x6 cm",
+  "description": "household multifunctional sewing box kit, Color pink: threads, needles, tape measure, scissors, thimble, buttons, safety pins, snaps",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "GPSR-WARN"
+  ],
+  "note": "sewing kit: scissors/needles"
+ },
+ {
+  "id": "PJ-224",
+  "source": "real (own catalog)",
+  "title": "Foldable laptop bed table 55x32x25 cm, tilting top, cup holder, light oak",
+  "description": "lazy table foldable bed table, Color C (light oak), tilting top + cup holder, black metal folding legs;",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "laptop bed table: not an electrical product"
+ },
+ {
+  "id": "PJ-005-en",
+  "source": "real (own catalog, en)",
+  "title": "Slow Feeder Dog Bowl with Maze Pattern - Anti-Gulping Pet Food Bowl, Non-Slip Base, Blue",
+  "description": "Slow Feeder Dog Bowl with Maze Pattern. Raised spiral maze slows fast eaters. Non-slip rubber base keeps the bowl in place. Durable food-safe plastic, easy to rinse. Approx. 20 cm diameter. Suits small and medium dogs and cats.",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "pet bowl \"food-safe\": pet bowls are not food contact materials"
+ },
+ {
+  "id": "PJ-014-en",
+  "source": "real (own catalog, en)",
+  "title": "Wall-Mounted Remote Control Holder Set of 3 - No-Drill Adhesive Organizer, White",
+  "description": "Wall-Mounted Remote Control Holder Set of 3. Keeps TV, AC and media remotes in one place. Strong adhesive, no drilling. Slim open-front design. Set of 3. Also for phones, glasses and small items.",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "remote control HOLDER is not electrical"
+ },
+ {
+  "id": "PJ-016-en",
+  "source": "real (own catalog, en)",
+  "title": "Wall-Mounted Router Shelf - No-Drill Floating Shelf for WiFi Router or TV Box with Cable Slot, White",
+  "description": "Wall-Mounted Router Shelf. Lifts the router off the floor or desk. Adhesive mount, no drilling. Cable slot keeps wires tidy. Fits most routers and set-top boxes. Clean white finish.",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "router SHELF is not radio equipment"
+ },
+ {
+  "id": "PJ-015-en",
+  "source": "real (own catalog, en)",
+  "title": "Mesh Laundry Bags Set of 3 - Zippered Wash Bags for Delicates, Socks and Lingerie (S/M/L)",
+  "description": "Mesh Laundry Bags Set of 3. Protects delicates in the washing machine. Fine mesh with smooth zipper. Three sizes: small, medium, large. Also handy for travel packing. Reusable and machine washable.",
+  "countries": "DE,FR,PL,EE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "FR-EPR",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "laundry bags are textile products"
+ },
+ {
+  "id": "PJ-015-de",
+  "source": "real (own catalog, de)",
+  "title": "Wäschenetz 3er Set mit Reißverschluss, S/M/L",
+  "description": "Wäschenetz 3er Set mit Reißverschluss, S/M/L. Schützt Feinwäsche in der Maschine. Feines Netz, leichtgängiger Reißverschluss. Drei Größen. Praktisch auch auf Reisen.",
+  "countries": "DE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP",
+   "TEX-FIBRE"
+  ],
+  "note": "German listing"
+ },
+ {
+  "id": "PJ-005-pl",
+  "source": "real (own catalog, pl)",
+  "title": "Miska spowalniająca jedzenie dla psa, labirynt, antypoślizgowa, niebieska",
+  "description": "Miska spowalniająca jedzenie dla psa, labirynt, antypoślizgowa, niebieska. Labirynt spowalnia łapczywe jedzenie. Gumowa podstawa antypoślizgowa. Trwały plastik bezpieczny dla żywności. Średnica ok. 20 cm.",
+  "countries": "PL",
+  "manufacturerInEU": "no",
+  "expect": [
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "Polish pet bowl"
+ },
+ {
+  "id": "PJ-006-de",
+  "source": "real (own catalog, de)",
+  "title": "Intelligenzspielzeug für Hunde, Leckerli-Puzzle mit Schiebern",
+  "description": "Intelligenzspielzeug für Hunde, Leckerli-Puzzle mit Schiebern. Schieber und Kegel verstecken Leckerlis. Beschäftigung gegen Langeweile. Rutschfeste Füße. Ca. 25 x 25 cm.",
+  "countries": "DE",
+  "manufacturerInEU": "no",
+  "expect": [
+   "DE-VERPACKG",
+   "GPSR-ID",
+   "GPSR-MANUF",
+   "GPSR-RESP"
+  ],
+  "note": "\"Spielzeug für Hunde\" is a pet product, not a toy"
+ },
+ {
+  "id": "PJ-304-GB",
+  "source": "real (own catalog)",
+  "title": "Highland cow plush toy, cream, 45 cm",
+  "description": "huggable highland cattle plush 45cm",
+  "countries": "GB",
+  "manufacturerInEU": "no",
+  "expect": [
+   "GB-MARKING"
+  ],
+  "note": "Great Britain only: EU rules not applied"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "yes",
+  "id": "S01",
+  "title": "Organic hydrating face cream 50 ml",
+  "description": "Eco-friendly face cream that cures acne in 7 days. Chemical-free, 100% natural. Made in France.",
+  "countries": "FR,DE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "COS-RP",
+   "COS-INCI",
+   "COS-CLAIM",
+   "CLM-ECO",
+   "DE-VERPACKG",
+   "FR-EPR"
+  ],
+  "note": "cosmetic with medicinal + generic green claims"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S02",
+  "title": "Antibacterial bamboo fibre kids cup set (4 cups)",
+  "description": "Eco-friendly melamine cups with bamboo fibre, BPA free, 100% non-toxic, kills 99.9% of germs.",
+  "countries": "DE,NL",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "FCM-DOC",
+   "FCM-BAMBOO",
+   "CLM-BIOCIDE",
+   "CLM-ECO",
+   "CLM-NONTOXIC",
+   "GPSR-CHILD",
+   "DE-VERPACKG"
+  ],
+  "note": "bamboo-melamine + biocidal claim"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S03",
+  "title": "LED bulb E27 9W warm white 806 lm",
+  "description": "Replaces 60W. 230V.",
+  "countries": "DE,FR,PL",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CE-ELEC",
+   "WEEE",
+   "ENERGY-LABEL",
+   "DE-VERPACKG",
+   "DE-ELEKTROG",
+   "FR-EPR"
+  ],
+  "note": "light source needs energy label"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S04",
+  "title": "Wireless Bluetooth earbuds with charging case",
+  "description": "Micro USB charging, 300 mAh battery, CE approved, FDA approved. -50% today only, was €39.99.",
+  "countries": "DE,FR",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CLM-CE-APPROVED",
+   "CHG-USBC",
+   "CLM-FDA",
+   "PRICE-REDUCTION",
+   "WEEE",
+   "BAT-INFO",
+   "BAT-EPR",
+   "BAT-REMOVE",
+   "DE-VERPACKG",
+   "DE-ELEKTROG",
+   "DE-BATTDG",
+   "FR-EPR"
+  ],
+  "note": "micro-USB earbuds"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S05",
+  "title": "Women's T-shirt, 100% cotton feel",
+  "description": "Ice silk sleeves. Composition: 95% cotton, 5% spandex.",
+  "countries": "PL,EE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "TEX-NAME",
+   "TEX-100"
+  ],
+  "note": "fibre names + 100% on a blend"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S06",
+  "title": "Climate neutral bamboo toothbrush set",
+  "description": "Biodegradable handle, carbon neutral shipping.",
+  "countries": "DE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "CLM-OFFSET",
+   "CLM-BIODEG",
+   "DE-VERPACKG"
+  ],
+  "note": "offsetting claim"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "no",
+  "id": "S07",
+  "title": "Wooden stacking toy rainbow, 6 pieces, for children 3+",
+  "description": "Model: WR-6P-01. Batch: 2611. Manufacturer: Example Toys Ltd, 12 Long Road, Shenzhen, info@example-toys.test. EU responsible person: Example Import, Parnu mnt 10, 10148 Tallinn, Estonia, eu@example-import.test. CE marked, tested to EN 71-1/2/3. Warning! Not suitable for children under 36 months. Small parts. Choking hazard.",
+  "countries": "EE,DE",
+  "expect": [
+   "DE-VERPACKG"
+  ],
+  "note": "compliant toy listing: only the off-listing DE packaging duty remains"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "no",
+  "id": "S08",
+  "title": "Bluetooth speaker BX-20, USB-C rechargeable",
+  "description": "Model: BX-20. Manufacturer: Example Audio Co., 8 Harbour Road, Hong Kong, support@example-audio.test. EU responsible person: Example Import, Parnu mnt 10, 10148 Tallinn, eu@example-import.test. CE. Charging: USB-C. Charger not included. Battery: Li-ion 3.7 V 1200 mAh, built in. Warning: do not expose to heat or water. WEEE-Reg.-Nr. DE 12345678.",
+  "countries": "DE",
+  "expect": [
+   "WEEE",
+   "BAT-INFO",
+   "BAT-EPR",
+   "BAT-REMOVE",
+   "DE-VERPACKG",
+   "DE-BATTDG"
+  ],
+  "note": "compliant electronics listing: only off-listing checks remain"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S09",
+  "title": "Baby rattle teether 0+ months",
+  "description": "Not suitable for children under 3 years. Silicone.",
+  "countries": "FR",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "CE-TOY",
+   "TOY-UNDER3",
+   "FR-EPR"
+  ],
+  "note": "baby toy with a contradictory 0-3 warning"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S10",
+  "title": "Bath towel 70x140, CE certified",
+  "description": "100% cotton, 500 gsm.",
+  "countries": "DE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "CE-MISUSE",
+   "CLM-CE-APPROVED",
+   "DE-VERPACKG"
+  ],
+  "note": "CE on a towel"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S11",
+  "title": "Laser pointer for cats, USB rechargeable",
+  "description": "Red dot, 5 modes.",
+  "countries": "NL,SE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CE-ELEC",
+   "LASER",
+   "WEEE",
+   "BAT-INFO",
+   "BAT-EPR",
+   "BAT-REMOVE"
+  ],
+  "note": "laser product"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S12",
+  "title": "LED tea lights, 12 pack, CR2032 included",
+  "description": "Flickering warm light, 100 hours.",
+  "countries": "IT,ES",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CE-ELEC",
+   "WEEE",
+   "BAT-INFO",
+   "BAT-EPR",
+   "BAT-COIN"
+  ],
+  "note": "coin cell warning"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S13",
+  "title": "Electric heated blanket, UKCA marked",
+  "description": "Double size, 220-240V EU plug, 6 heat settings, 100% polyester.",
+  "countries": "DE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CE-UKCA-EU",
+   "CE-ELEC",
+   "WEEE",
+   "DE-ELEKTROG",
+   "DE-VERPACKG"
+  ],
+  "note": "UKCA-only product offered in the EU"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S14",
+  "title": "Neck massager with heat - relieves arthritis pain, clinically proven",
+  "description": "USB rechargeable.",
+  "countries": "PL",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "GPSR-WARN",
+   "CE-ELEC",
+   "CLM-MEDICAL",
+   "WEEE",
+   "BAT-INFO",
+   "BAT-EPR",
+   "BAT-REMOVE"
+  ],
+  "note": "medical claim"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S15",
+  "title": "Kuscheltier Hase 30 cm",
+  "description": "Weiches Plüschtier. Achtung! Nicht für Kinder unter 3 Jahren geeignet. Kleine Teile.",
+  "countries": "DE",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "CE-TOY",
+   "DE-VERPACKG"
+  ],
+  "note": "German toy listing with warning"
+ },
+ {
+  "source": "synthetic edge case",
+  "manufacturerInEU": "unknown",
+  "id": "S16",
+  "title": "Koc z mikrofibry 150x200",
+  "description": "Skład: 100% poliester. Rabat -30%.",
+  "countries": "PL",
+  "expect": [
+   "GPSR-MANUF",
+   "GPSR-ID",
+   "GPSR-RESP",
+   "PRICE-REDUCTION"
+  ],
+  "note": "Polish blanket with composition + discount"
+ }
+]
