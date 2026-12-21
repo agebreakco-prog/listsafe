@@ -1,0 +1,30 @@
+{
+ "corpusDate": "2026-12-20",
+ "rules": 56,
+ "sources": 38,
+ "dev": {
+  "n": 72,
+  "tp": 619,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1
+ },
+ "heldoutBlind": {
+  "n": 38,
+  "tp": 271,
+  "fp": 16,
+  "fn": 4,
+  "precision": 0.944,
+  "recall": 0.985
+ },
+ "heldout": {
+  "n": 38,
+  "tp": 275,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1,
+  "recall": 1
+ },
+ "uncited": 0
+}
