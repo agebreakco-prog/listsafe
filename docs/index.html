@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ListSafe</title>
 <meta name="description" content="ListSafe: EU product-compliance pre-check for marketplace listings, with a citation for every finding. Guidance, not legal advice.">
-<meta name="ls-repo" content="https://github.com/agebreakco-prog/listsafe">
 <style>
 :root{--bg:#f6f7f9;--panel:#fff;--ink:#16202c;--muted:#5b6776;--line:#dde2e8;--accent:#1f5fbf;--accent-ink:#fff;
 --fail:#b42318;--fail-bg:#fdecea;--miss:#a15c00;--miss-bg:#fff4e0;--check:#1f5fbf;--check-bg:#e8f0fc;--info:#5b6776;--info-bg:#eef1f4;--ok:#127a46;--code:#f0f3f7}
@@ -110,15 +109,15 @@ details summary{cursor:pointer;font-weight:600}
 
   <section class="card" style="margin-bottom:16px" id="evalbox" hidden>
     <h2 style="margin:0 0 4px;font-size:17px">How accurate is it?</h2>
-    <p class="muted" style="margin:0">Hand-labelled test set of real listings from my own marketplace catalog plus synthetic edge cases. Scored per (listing, obligation).</p>
+    <p class="muted" style="margin:0">Labelled test set of real listings from my own marketplace catalog plus synthetic edge cases. Scored per (listing, obligation).</p>
     <div class="kpis" id="kpis"></div>
-    <p class="muted" style="margin:0;font-size:13px">Full table and failure analysis: <a href="https://github.com/agebreakco-prog/listsafe/blob/main/tests/RESULTS.md" id="resultslink">tests/RESULTS.md</a>. Demo video (2:39): <a href="video/listsafe-demo.mp4">video/listsafe-demo.mp4</a>. Source: <a href="https://github.com/agebreakco-prog/listsafe">github.com/agebreakco-prog/listsafe</a>.</p>
+    <p class="muted" style="margin:0;font-size:13px">Full table and failure analysis: <a href="https://github.com/" id="resultslink">tests/RESULTS.md</a>.</p>
   </section>
 </main>
 <footer><div class="wrap">
   <details><summary>Official sources used (<span id="nsrc"></span>)</summary><ul class="srcs" id="srcs"></ul></details>
   <p>How it works: (1) product features are extracted from the text with a transparent multilingual lexicon (in the full system a multimodal LLM fills the same feature schema); (2) deterministic rules decide which obligations apply in each target country; (3) a citation gate drops any finding without an official source ("no source = no claim"); (4) a fix draft with standard warnings in the target languages is generated. Nothing is published automatically.</p>
-  <p>ListSafe proof of concept by Mick Paja for the NeuraViz AI Challenge 2026-27. Built with help from an AI coding assistant. Not affiliated with the EU or any authority.</p>
+  <p>ListSafe proof of concept by Mick Paja for the NeuraViz AI Challenge 2026-27. Created by an AI system (Anthropic Claude) at Mick Paja's direction. Not affiliated with the EU or any authority.</p>
 </div></footer>
 <script src="listsafe-engine.js"></script>
 <script src="examples.js"></script>
