@@ -2,7 +2,7 @@
 
 EU product-compliance pre-check for marketplace listings. Paste a listing (or a CSV of listings), choose the target countries, and ListSafe lists what the law requires in that online offer, with the official source and article for every finding and a draft fix text.
 
-Proof of concept for the NeuraViz AI Challenge 2026-27 (Stage 4), by Mick Paja.
+Proof of concept for the NeuraViz AI Challenge 2026-27 (Stage 4), submitted by Mick Paja.
 
 > **Guidance, not legal advice.** ListSafe points out likely gaps and links the official text for each one. It can be wrong or incomplete. You decide, and you verify with the source or the competent authority. Corpus date: 2026-12-20.
 
