@@ -4,10 +4,6 @@ EU product-compliance pre-check for marketplace listings. Paste a listing (or a 
 
 Proof of concept for the NeuraViz AI Challenge 2026-27 (Stage 4), by Mick Paja.
 
-**Live demo:** https://agebreakco-prog.github.io/listsafe/ · **Demo video (2:39):** https://agebreakco-prog.github.io/listsafe/video/listsafe-demo.mp4
-
-AI disclosure: built with help from an AI coding assistant; the idea, rule choices, labels and decisions are mine.
-
 > **Guidance, not legal advice.** ListSafe points out likely gaps and links the official text for each one. It can be wrong or incomplete. You decide, and you verify with the source or the competent authority. Corpus date: 2026-12-20.
 
 ## What it checks
@@ -48,7 +44,7 @@ Everything runs in the browser. The listing text is never sent anywhere. Nothing
 | Development + held-out, current engine | 110 | 894 | 100% | 100% |
 | Target from the proposal | | | >= 90% | >= 80% |
 
-The blind run is the honest number; the current-engine row is no longer blind. All 7 blind-run errors were text-reading errors, not legal-rule errors (details and the per-listing table: [tests/RESULTS.md](tests/RESULTS.md)). The labels are my own reading of the law, not a lawyer's review; this is a limitation of the evaluation.
+The blind run is the honest number; the current-engine row is no longer blind. All 7 blind-run errors were text-reading errors, not legal-rule errors (details and the per-listing table: [tests/RESULTS.md](tests/RESULTS.md)). The labels were set during development (by the AI system, at Mick Paja's direction), not reviewed by a lawyer; this is a limitation of the evaluation.
 
 ## Run it
 
@@ -67,17 +63,17 @@ No dependencies besides Node.js (tests) and Python 3 (build script, local server
 
 ## Demo video
 
-`docs/video/listsafe-demo.mp4` (2:39, 1280x720, no voice) is rendered by `video/render_demo.py` from real screenshots of the app (`video/shots/`, taken with headless Edge from the deep links above) plus code-drawn slides.
+`video/listsafe-demo.mp4` (2:39, 1280x720, no voice) is rendered by `video/render_demo.py` from real screenshots of the app (`video/shots/`, taken with headless Edge from the deep links above) plus code-drawn slides.
 
 ## Limitations
 
-- Rule coverage is focused on the product types I actually sell (household goods, toys, small electronics, textiles). Many areas are not covered (machinery, chemicals and mixtures (CLP), food, medical devices beyond claims, construction products, detailed national rules outside DE/FR/GB).
+- Rule coverage is focused on the product types in Mick Paja's own marketplace catalog (household goods, toys, small electronics, textiles). Many areas are not covered (machinery, chemicals and mixtures (CLP), food, medical devices beyond claims, construction products, detailed national rules outside DE/FR/GB).
 - The text extractor can misread unusual wording; every feature it detected is shown so the seller can see why a rule fired.
 - "Check" items cannot be verified from listing text (registrations, test reports).
 - Law changes: every source has a corpus date; the plan is a weekly refresh with change detection.
 
 ## Disclosure
 
-Built by Mick Paja with help from an AI coding assistant. The idea, rule choices and test labels are mine. Not affiliated with the EU, any Member State authority or any marketplace.
+ListSafe (code, rules, test labels and documentation) was created by an AI system (Anthropic Claude) at Mick Paja's direction; Mick Paja directed and submitted the project. No third-party material was used apart from the official legal texts it cites. Not affiliated with the EU, any Member State authority or any marketplace.
 
 License: MIT.
