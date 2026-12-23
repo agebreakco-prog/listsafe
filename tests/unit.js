@@ -32,4 +32,7 @@ t('translated toy warning draft for each target language', () => {
   const r = LS.check({ title: 'Plush toy fox', countries: 'DE,FR,PL' });
   assert(r.draft.warnings.de[0].startsWith('Achtung')); assert(r.draft.warnings.fr[0].startsWith('Attention')); assert(r.draft.warnings.pl[0].startsWith('Ostrze'));
 });
+t('German compound toy words (Pl\u00fcschtier, Stofftier) are read as toys', () => {
+  for (const title of ['Kinder Pl\u00fcschtier Hase', 'Stofftier Fuchs f\u00fcr Kinder']) { const r = LS.check({ title, countries: 'DE' }); assert(r.findings.some(f => f.id === 'CE-TOY'), title); }
+});
 console.log(n + ' unit tests passed');
